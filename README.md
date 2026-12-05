@@ -2,7 +2,7 @@
 
 My QA portfolio site ([airelmaesalazar.netlify.app](https://airelmaesalazar.netlify.app)) and an end-to-end test suite I wrote for it with **Playwright**.
 
-![Playwright tests](../../actions/workflows/playwright.yml/badge.svg)
+[![Playwright tests](https://github.com/airel28/portfolio-playwright-tests/actions/workflows/playwright.yml/badge.svg)](https://github.com/airel28/portfolio-playwright-tests/actions/workflows/playwright.yml)
 
 ## What's tested
 
